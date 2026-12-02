@@ -19,7 +19,7 @@
     "test:e2e": "playwright test --config=tests/e2e/playwright.config.js"
   },
   "dependencies": {
-    "chart.js": "4.6.1",
+    "chart.js": "4.6.2",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.4",
     "helmet": "^8.3.0",
